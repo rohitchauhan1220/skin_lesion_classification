@@ -1,7 +1,50 @@
-# 🩺 Skin Lesion Classification 
+# 🩺 Skin Lesion Classification using Deep Learning (ResNet18)
+
+A deep learning-based skin lesion classification system built using **PyTorch** and **ResNet18**. This project uses the **HAM10000** dataset to classify skin lesions into **Benign** and **Malignant** categories through transfer learning.
+
+---
+
+## 📌 Project Overview
+
+Early detection of skin cancer is critical for effective treatment. This project leverages transfer learning with a pretrained ResNet18 convolutional neural network to classify dermoscopic images of skin lesions.
+
+The original HAM10000 dataset contains **7 diagnostic classes**, which are mapped into **2 classes**:
+
+- **Benign**
+- **Malignant**
+
+---
+
+## 🚀 Features
+
+- Transfer Learning using **ResNet18**
+- Binary Classification (Benign vs Malignant)
+- Data Augmentation
+- Automatic Train/Test Split
+- Training Loss Visualization
+- Model Saving (`skin_model.pth`)
+- Image Prediction Script
+- CPU and GPU Support (PyTorch)
+
+---
+
+## 🛠️ Technologies Used
+
+- Python 3.x
+- PyTorch
+- Torchvision
+- Pandas
+- NumPy
+- Matplotlib
+- Pillow
+- Scikit-learn
+- tqdm
+
+---
 
 ## 📂 Project Structure
 
+```
 SkinLesionClassifier/
 │
 ├── dataset/
@@ -19,6 +62,8 @@ SkinLesionClassifier/
 ├── requirements.txt
 └── README.md
 ```
+
+---
 
 ## 📊 Dataset
 
@@ -38,7 +83,7 @@ dataset/
 └── HAM10000_metadata.csv
 ```
 
-> **Note:** The dataset is not included in this repository due to its size and licensing.
+> **Note:** The dataset is not included in this repository due to its size.
 
 ---
 
@@ -89,4 +134,7 @@ Example output:
 Prediction : Benign
 Confidence : 78.70%
 ```
+
+---
+
 
